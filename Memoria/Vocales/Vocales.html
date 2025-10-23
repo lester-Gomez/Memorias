@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Juego de Memoria</title>
+  <link rel="stylesheet" href="Estilos.css">
+</head>
+<body>
+  <h1>Juego de Memoria</h1>
+
+  <div id="levelList">
+    <span>Nivel:</span>
+    <button class="lvlBtn" data-lvl="1">1</button>
+    <button class="lvlBtn" data-lvl="2">2</button>
+    <button class="lvlBtn" data-lvl="3">3</button>
+    <button class="lvlBtn" data-lvl="4">4</button>
+    <button class="lvlBtn" data-lvl="5">5</button>
+  </div>
+
+  <div id="game">
+    <div id="left" class="side"></div>
+    <div id="right" class="side"></div>
+  </div>
+
+  <p id="message"></p>
+
+  <div id="controls">
+    <button id="prevLevel">Anterior nivel</button>
+    <button id="nextLevel" style="display:none;">Siguiente nivel</button>
+  </div>
+
+  <a href="../principal.html">🏠 Regresar al menú principal</a>
+  <script src="gemer.js"></script>
+</body>
+</html>
